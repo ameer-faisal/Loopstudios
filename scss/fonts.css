@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "Alata";
+  src: url(https://fonts.google.com/specimen/Alata) format("woff2");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Josefin Sans";
+  src: url(https://fonts.google.com/specimen/Josefin+Sans) format("woff2");
+  font-weight: 300;
+}
+@font-face {
+  font-family: "FontAwesome";
+  src: url(https://fontawesome.com) format("woff2");
+}
+extaract {
+  font-family: "Alata", sans-serif;
+}/*# sourceMappingURL=fonts.css.map */

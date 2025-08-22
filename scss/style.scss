@@ -1,0 +1,30 @@
+@use 'variables' as *;
+@use 'fonts' as f;
+@use 'mixins';
+@use 'layout';
+@use 'headers';
+@use 'section';
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: f.$font-family-secondary;
+    font-size: f.$font-size-base;
+    color: $black;
+    background-color: $white;
+    text-transform: lowercase;
+}
+.container{
+ max-width: 1200px; 
+  margin: 50px 10%;
+  padding: 0 10px;
+}
+@media (max-width:768px) {
+    .container {
+  padding: 0 10px;
+}
+}

@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:wght@300&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap");
+h1 {
+  font-family: "Alata", sans-serif;
+  font-size: 2.5em;
+  text-transform: lowercase;
+}
+
+.hero-img {
+  background-image: url("../images/desktop/image-hero.jpg");
+  height: 668px;
+  width: 100%;
+  background-repeat: no-repeat;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.nav-bar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header {
+  height: 668px;
+  color: hsl(0, 0%, 100%);
+}
+
+a {
+  text-decoration: none;
+  color: hsl(0, 0%, 100%);
+}
+
+li {
+  list-style-type: none;
+  margin-left: 30px;
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+}
+
+.text-header {
+  border: 2px solid hsl(0, 0%, 100%);
+  font-weight: 100;
+  font-size: 70px;
+  text-transform: uppercase;
+  width: 50%;
+  font-family: "Josefin Sans", sans-serif;
+  margin-top: 100px;
+}
+
+/*# sourceMappingURL=headers.css.map */

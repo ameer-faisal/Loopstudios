@@ -1,0 +1,205 @@
+@use 'variables' as *;
+@use 'fonts';
+@use 'mixins';
+
+
+.img {
+    background : url(../images/desktop/image-interactive.jpg) no-repeat;
+    width: 100%;
+    height: 500px;
+    position: relative;
+    top: 50px;
+    left: 50px;
+}
+.text {
+    position: relative;
+    width: 45%;
+    background-color: $white;
+    top: -170px;
+    right: -600px;
+    padding: 50px;
+}
+.text h2 {
+    font-size:40px;
+    font-weight: 100;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+.text p {
+    color: #555;
+}
+.h1-btn{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.h1-btn h2 {
+    text-transform: uppercase;
+    font-weight: 100;
+}
+#see-more , #see-more1 {
+    background-color: $white;
+   width: 100px;
+  height: 30px;
+  text-transform: uppercase;
+}
+#see-more:hover , #see-more1:hover{
+     background-color: $black;
+     cursor: pointer;
+     color: white;
+}
+section .cards {
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    gap: 20px;
+}
+.cards h3 {
+  color: hsl(0, 0%, 100%);
+  font-family: "Josefin Sans", sans-serif;
+  text-transform: uppercase;
+  font-weight: 100;
+  font-size: 40px;
+  margin-right: 2px;
+  margin-left: 20px;
+  margin-top: -110px;
+}
+.card {
+    background: linear-gradient(to top , #0000002c , #00000000);
+margin-top: 10px;
+}
+picture img {
+    width: 100%;
+    height: 100%;
+}
+footer{
+    background-color: black;
+    color: $white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    height: 125px;
+}
+.footer-content {
+    margin-left: 100px;
+}
+.first-li{
+    margin-left: 0px;
+}
+.icons-p{
+margin-right: 100px;
+}
+footer .logo-text {
+font-size: 20px;
+margin-bottom: 20px;
+}
+footer small {
+    font-size: 16px;
+    color: #555;
+}
+.icons {
+    gap: 20px;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+.icons:hover{
+    cursor: pointer;
+    border-bottom: 2px solid white;
+    border-radius: 2px;
+}
+@media (max-width:768px) {
+    .img {
+   width: 100%;
+    height: 170px;
+    background-size: cover;
+    position: relative;
+    left: 0;
+    top: 0;
+    margin-bottom: 20px;
+  
+}
+.text {
+	position: relative;
+	width: 100%;
+	background-color: hsl(0, 0%, 100%); 
+	top: 0px; 
+	right: 0px;
+	padding: 0px;
+    text-align: center;
+}
+.text h2 {
+    font-size: 30px;
+
+}
+.text p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+section .cards {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+picture img {
+  height: auto
+}
+.card{
+    height: 100px;
+}
+.cards h3 {
+ color: hsl(0, 0%, 100%);
+    text-transform: uppercase;
+    font-weight: 100;
+    margin-right: 40%;
+    font-size: 27px;
+    align-content: center;
+    margin-top: -90px;
+}
+footer{
+    margin-top: 20px;
+    padding-bottom: 20px;
+    flex-direction: column;
+    height: auto;
+}
+.footer-content {
+ text-align: center;
+ margin-left: 0px;
+}
+footer .logo-text {
+text-align: center;
+margin-top: 20px;
+font-weight: 700;
+}
+footer ul{
+    flex-direction: column;
+}
+footer li{
+    margin-left: 0;
+}
+footer li {
+    margin-bottom: 20px;
+}
+.icons-p {
+  margin-right: 0px;
+}
+.icons {
+  justify-content: center;
+}
+#see-more {
+    display: none;
+}
+#see-more1 {
+    display: block;
+}
+.h1-btn {
+  display: block;
+  text-align: center;
+}
+.btn2{
+    display: flex;
+    justify-content: center;
+}
+}

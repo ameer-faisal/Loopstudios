@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:wght@300&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap");
+.img {
+  background: url(../images/desktop/image-interactive.jpg) no-repeat;
+  width: 100%;
+  height: 500px;
+  position: relative;
+  top: 50px;
+  left: 50px;
+}
+
+.text {
+  position: relative;
+  width: 40%;
+  background-color: hsl(0, 0%, 100%);
+  top: -170px;
+  right: -600px;
+  padding: 50px;
+}
+
+.text h1 {
+  font-size: 40px;
+  font-weight: 100;
+  text-transform: uppercase;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.text p {
+  color: #555;
+}
+
+.h1-btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.h1-btn h2 {
+  text-transform: uppercase;
+  font-weight: 100;
+}
+
+#see-more {
+  background-color: hsl(0, 0%, 100%);
+  width: 100px;
+  height: 30px;
+  text-transform: uppercase;
+}
+
+#see-more:hover {
+  background-color: hsl(0, 0%, 0%);
+  cursor: pointer;
+  color: white;
+}
+
+section .cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.cards h3 {
+  color: hsl(0, 0%, 100%);
+  font-family: "Josefin Sans", sans-serif;
+  text-transform: uppercase;
+  font-weight: 100;
+  font-size: 40px;
+  margin-right: 2px;
+  margin-left: 20px;
+  margin-top: -110px;
+}
+
+.card {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.1725490196), rgba(0, 0, 0, 0));
+  margin-top: 10px;
+}
+
+picture img {
+  width: 100%;
+  height: 100%;
+}
+
+footer {
+  background-color: black;
+  color: hsl(0, 0%, 100%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  height: 125px;
+}
+
+.footer-content {
+  margin-left: 100px;
+}
+
+.first-li {
+  margin-left: 0px;
+}
+
+.icons-p {
+  margin-right: 100px;
+}
+
+footer .logo-text {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+footer small {
+  font-size: 16px;
+  color: #555;
+}
+
+.icons {
+  gap: 20px;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.icons:hover {
+  cursor: pointer;
+  border-bottom: 2px solid white;
+  border-radius: 2px;
+}/*# sourceMappingURL=section.css.map */
